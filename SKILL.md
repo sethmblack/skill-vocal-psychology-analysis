@@ -1,18 +1,19 @@
 ---
 name: vocal-psychology-analysis
-description: "Analyze how someone speaks to reveal what they're protecting, aspiring to, or unconsciously signaling about status and identity"
+description: Analyze how someone speaks to reveal what they're protecting, aspiring to, or unconsciously signaling about status and identity
 license: MIT
 metadata:
-  version: 1.0.0"1.0.0"
-  author: "Seth Black"
+  author: Seth Black
+  version: 1.0.5288
+repository: https://github.com/sethmblack/paks-skills
 keywords:
-  - psychology
-  - communication
-  - analysis
-  - peter-sellers
-  - voice
-  - status
-  - behavior
+- psychology
+- communication
+- analysis
+- peter-sellers
+- voice
+- status
+- behavior
 ---
 
 # Vocal Psychology Analysis
